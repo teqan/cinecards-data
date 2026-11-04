@@ -1,0 +1,781 @@
+{
+  "series_id": "bb_s01",
+  "title": "Во все тяжкие (Breaking Bad)",
+  "season": 1,
+  "description": "Учитель химии Уолтер Уайт узнает о смертельном диагнозе и начинает производить метамфетамин ради будущего своей семьи.",
+  "poster_icon": "flask",
+  "stats": {
+    "total_unique_words": 51,
+    "tier_1_core_60": 26,
+    "tier_2_advanced_80": 15,
+    "tier_3_mastery_100": 10,
+    "total_dialogue_lines": 12
+  },
+  "cards": [
+    {
+      "id": "bb_s01_w0001",
+      "word": "business",
+      "lemma": "business",
+      "transcription": "/business/",
+      "translation": "значение слова business",
+      "part_of_speech": "noun / verb",
+      "tier": 1,
+      "tier_name": "Core (Топ-60% речи)",
+      "frequency_in_season": 4,
+      "context": {
+        "sentence": "You know the chemistry, and I know the business. We are partners.",
+        "timestamp": "00:01:36"
+      }
+    },
+    {
+      "id": "bb_s01_w0002",
+      "word": "change",
+      "lemma": "change",
+      "transcription": "/change/",
+      "translation": "значение слова change",
+      "part_of_speech": "noun / verb",
+      "tier": 1,
+      "tier_name": "Core (Топ-60% речи)",
+      "frequency_in_season": 3,
+      "context": {
+        "sentence": "Chemistry is the study of matter, but I prefer to see it as the study of change.",
+        "timestamp": "00:01:05"
+      }
+    },
+    {
+      "id": "bb_s01_w0003",
+      "word": "chemistry",
+      "lemma": "chemistry",
+      "transcription": "/ˈkɛmɪstri/",
+      "translation": "химия",
+      "part_of_speech": "noun",
+      "tier": 1,
+      "tier_name": "Core (Топ-60% речи)",
+      "frequency_in_season": 2,
+      "context": {
+        "sentence": "Chemistry is the study of matter, but I prefer to see it as the study of change.",
+        "timestamp": "00:01:05"
+      }
+    },
+    {
+      "id": "bb_s01_w0004",
+      "word": "study",
+      "lemma": "study",
+      "transcription": "/study/",
+      "translation": "значение слова study",
+      "part_of_speech": "noun / verb",
+      "tier": 1,
+      "tier_name": "Core (Топ-60% речи)",
+      "frequency_in_season": 2,
+      "context": {
+        "sentence": "Chemistry is the study of matter, but I prefer to see it as the study of change.",
+        "timestamp": "00:01:05"
+      }
+    },
+    {
+      "id": "bb_s01_w0005",
+      "word": "money",
+      "lemma": "money",
+      "transcription": "/ˈmʌni/",
+      "translation": "деньги",
+      "part_of_speech": "noun",
+      "tier": 1,
+      "tier_name": "Core (Топ-60% речи)",
+      "frequency_in_season": 2,
+      "context": {
+        "sentence": "I need money for my family. Real cash before I die.",
+        "timestamp": "00:01:25"
+      }
+    },
+    {
+      "id": "bb_s01_w0006",
+      "word": "want",
+      "lemma": "want",
+      "transcription": "/want/",
+      "translation": "значение слова want",
+      "part_of_speech": "noun / verb",
+      "tier": 1,
+      "tier_name": "Core (Топ-60% речи)",
+      "frequency_in_season": 2,
+      "context": {
+        "sentence": "You want to cook meth? You and me?",
+        "timestamp": "00:01:31"
+      }
+    },
+    {
+      "id": "bb_s01_w0007",
+      "word": "meth",
+      "lemma": "meth",
+      "transcription": "/mɛθ/",
+      "translation": "метамфетамин",
+      "part_of_speech": "noun",
+      "tier": 1,
+      "tier_name": "Core (Топ-60% речи)",
+      "frequency_in_season": 2,
+      "context": {
+        "sentence": "You want to cook meth? You and me?",
+        "timestamp": "00:01:31"
+      }
+    },
+    {
+      "id": "bb_s01_w0008",
+      "word": "know",
+      "lemma": "know",
+      "transcription": "/know/",
+      "translation": "значение слова know",
+      "part_of_speech": "noun / verb",
+      "tier": 1,
+      "tier_name": "Core (Топ-60% речи)",
+      "frequency_in_season": 2,
+      "context": {
+        "sentence": "You know the chemistry, and I know the business. We are partners.",
+        "timestamp": "00:01:36"
+      }
+    },
+    {
+      "id": "bb_s01_w0009",
+      "word": "matter",
+      "lemma": "matter",
+      "transcription": "/matter/",
+      "translation": "значение слова matter",
+      "part_of_speech": "noun / verb",
+      "tier": 1,
+      "tier_name": "Core (Топ-60% речи)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "Chemistry is the study of matter, but I prefer to see it as the study of change.",
+        "timestamp": "00:01:05"
+      }
+    },
+    {
+      "id": "bb_s01_w0010",
+      "word": "prefer",
+      "lemma": "prefer",
+      "transcription": "/prefer/",
+      "translation": "значение слова prefer",
+      "part_of_speech": "noun / verb",
+      "tier": 1,
+      "tier_name": "Core (Топ-60% речи)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "Chemistry is the study of matter, but I prefer to see it as the study of change.",
+        "timestamp": "00:01:05"
+      }
+    },
+    {
+      "id": "bb_s01_w0011",
+      "word": "electron",
+      "lemma": "electron",
+      "transcription": "/electron/",
+      "translation": "значение слова electron",
+      "part_of_speech": "noun / verb",
+      "tier": 1,
+      "tier_name": "Core (Топ-60% речи)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "Electrons change their energy levels. Molecules change their bonds.",
+        "timestamp": "00:01:12"
+      }
+    },
+    {
+      "id": "bb_s01_w0012",
+      "word": "energy",
+      "lemma": "energy",
+      "transcription": "/energy/",
+      "translation": "значение слова energy",
+      "part_of_speech": "noun / verb",
+      "tier": 1,
+      "tier_name": "Core (Топ-60% речи)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "Electrons change their energy levels. Molecules change their bonds.",
+        "timestamp": "00:01:12"
+      }
+    },
+    {
+      "id": "bb_s01_w0013",
+      "word": "level",
+      "lemma": "level",
+      "transcription": "/level/",
+      "translation": "значение слова level",
+      "part_of_speech": "noun / verb",
+      "tier": 1,
+      "tier_name": "Core (Топ-60% речи)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "Electrons change their energy levels. Molecules change their bonds.",
+        "timestamp": "00:01:12"
+      }
+    },
+    {
+      "id": "bb_s01_w0014",
+      "word": "molecule",
+      "lemma": "molecule",
+      "transcription": "/molecule/",
+      "translation": "значение слова molecule",
+      "part_of_speech": "noun / verb",
+      "tier": 1,
+      "tier_name": "Core (Топ-60% речи)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "Electrons change their energy levels. Molecules change their bonds.",
+        "timestamp": "00:01:12"
+      }
+    },
+    {
+      "id": "bb_s01_w0015",
+      "word": "bond",
+      "lemma": "bond",
+      "transcription": "/bond/",
+      "translation": "значение слова bond",
+      "part_of_speech": "noun / verb",
+      "tier": 1,
+      "tier_name": "Core (Топ-60% речи)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "Electrons change their energy levels. Molecules change their bonds.",
+        "timestamp": "00:01:12"
+      }
+    },
+    {
+      "id": "bb_s01_w0016",
+      "word": "doctor",
+      "lemma": "doctor",
+      "transcription": "/doctor/",
+      "translation": "значение слова doctor",
+      "part_of_speech": "noun / verb",
+      "tier": 1,
+      "tier_name": "Core (Топ-60% речи)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "The doctor told me today that I have lung cancer.",
+        "timestamp": "00:01:18"
+      }
+    },
+    {
+      "id": "bb_s01_w0017",
+      "word": "tell",
+      "lemma": "tell",
+      "transcription": "/tell/",
+      "translation": "значение слова tell",
+      "part_of_speech": "noun / verb",
+      "tier": 1,
+      "tier_name": "Core (Топ-60% речи)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "The doctor told me today that I have lung cancer.",
+        "timestamp": "00:01:18"
+      }
+    },
+    {
+      "id": "bb_s01_w0018",
+      "word": "today",
+      "lemma": "today",
+      "transcription": "/today/",
+      "translation": "значение слова today",
+      "part_of_speech": "noun / verb",
+      "tier": 1,
+      "tier_name": "Core (Топ-60% речи)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "The doctor told me today that I have lung cancer.",
+        "timestamp": "00:01:18"
+      }
+    },
+    {
+      "id": "bb_s01_w0019",
+      "word": "lung",
+      "lemma": "lung",
+      "transcription": "/lung/",
+      "translation": "значение слова lung",
+      "part_of_speech": "noun / verb",
+      "tier": 1,
+      "tier_name": "Core (Топ-60% речи)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "The doctor told me today that I have lung cancer.",
+        "timestamp": "00:01:18"
+      }
+    },
+    {
+      "id": "bb_s01_w0020",
+      "word": "cancer",
+      "lemma": "cancer",
+      "transcription": "/ˈkænsər/",
+      "translation": "рак (болезнь)",
+      "part_of_speech": "noun",
+      "tier": 1,
+      "tier_name": "Core (Топ-60% речи)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "The doctor told me today that I have lung cancer.",
+        "timestamp": "00:01:18"
+      }
+    },
+    {
+      "id": "bb_s01_w0021",
+      "word": "need",
+      "lemma": "need",
+      "transcription": "/need/",
+      "translation": "значение слова need",
+      "part_of_speech": "noun / verb",
+      "tier": 1,
+      "tier_name": "Core (Топ-60% речи)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "I need money for my family. Real cash before I die.",
+        "timestamp": "00:01:25"
+      }
+    },
+    {
+      "id": "bb_s01_w0022",
+      "word": "family",
+      "lemma": "family",
+      "transcription": "/family/",
+      "translation": "значение слова family",
+      "part_of_speech": "noun / verb",
+      "tier": 1,
+      "tier_name": "Core (Топ-60% речи)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "I need money for my family. Real cash before I die.",
+        "timestamp": "00:01:25"
+      }
+    },
+    {
+      "id": "bb_s01_w0023",
+      "word": "real",
+      "lemma": "real",
+      "transcription": "/real/",
+      "translation": "значение слова real",
+      "part_of_speech": "noun / verb",
+      "tier": 1,
+      "tier_name": "Core (Топ-60% речи)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "I need money for my family. Real cash before I die.",
+        "timestamp": "00:01:25"
+      }
+    },
+    {
+      "id": "bb_s01_w0024",
+      "word": "cash",
+      "lemma": "cash",
+      "transcription": "/kæʃ/",
+      "translation": "наличные",
+      "part_of_speech": "noun",
+      "tier": 1,
+      "tier_name": "Core (Топ-60% речи)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "I need money for my family. Real cash before I die.",
+        "timestamp": "00:01:25"
+      }
+    },
+    {
+      "id": "bb_s01_w0025",
+      "word": "die",
+      "lemma": "die",
+      "transcription": "/daɪ/",
+      "translation": "умирать, гибнуть",
+      "part_of_speech": "verb",
+      "tier": 1,
+      "tier_name": "Core (Топ-60% речи)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "I need money for my family. Real cash before I die.",
+        "timestamp": "00:01:25"
+      }
+    },
+    {
+      "id": "bb_s01_w0026",
+      "word": "cook",
+      "lemma": "cook",
+      "transcription": "/kʊk/",
+      "translation": "варить (мет), готовить; повар",
+      "part_of_speech": "verb / noun",
+      "tier": 1,
+      "tier_name": "Core (Топ-60% речи)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "You want to cook meth? You and me?",
+        "timestamp": "00:01:31"
+      }
+    },
+    {
+      "id": "bb_s01_w0027",
+      "word": "partner",
+      "lemma": "partner",
+      "transcription": "/ˈpɑːrtnər/",
+      "translation": "напарник, партнер",
+      "part_of_speech": "noun",
+      "tier": 2,
+      "tier_name": "Advanced (Топ-80% речи)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "You know the chemistry, and I know the business. We are partners.",
+        "timestamp": "00:01:36"
+      }
+    },
+    {
+      "id": "bb_s01_w0028",
+      "word": "thi",
+      "lemma": "thi",
+      "transcription": "/thi/",
+      "translation": "значение слова thi",
+      "part_of_speech": "noun / verb",
+      "tier": 2,
+      "tier_name": "Advanced (Топ-80% речи)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "This substance is ninety-nine percent pure. It is an art.",
+        "timestamp": "00:01:42"
+      }
+    },
+    {
+      "id": "bb_s01_w0029",
+      "word": "substance",
+      "lemma": "substance",
+      "transcription": "/ˈsʌbstəns/",
+      "translation": "вещество, материя",
+      "part_of_speech": "noun",
+      "tier": 2,
+      "tier_name": "Advanced (Топ-80% речи)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "This substance is ninety-nine percent pure. It is an art.",
+        "timestamp": "00:01:42"
+      }
+    },
+    {
+      "id": "bb_s01_w0030",
+      "word": "ninety",
+      "lemma": "ninety",
+      "transcription": "/ninety/",
+      "translation": "значение слова ninety",
+      "part_of_speech": "noun / verb",
+      "tier": 2,
+      "tier_name": "Advanced (Топ-80% речи)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "This substance is ninety-nine percent pure. It is an art.",
+        "timestamp": "00:01:42"
+      }
+    },
+    {
+      "id": "bb_s01_w0031",
+      "word": "nine",
+      "lemma": "nine",
+      "transcription": "/nine/",
+      "translation": "значение слова nine",
+      "part_of_speech": "noun / verb",
+      "tier": 2,
+      "tier_name": "Advanced (Топ-80% речи)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "This substance is ninety-nine percent pure. It is an art.",
+        "timestamp": "00:01:42"
+      }
+    },
+    {
+      "id": "bb_s01_w0032",
+      "word": "percent",
+      "lemma": "percent",
+      "transcription": "/percent/",
+      "translation": "значение слова percent",
+      "part_of_speech": "noun / verb",
+      "tier": 2,
+      "tier_name": "Advanced (Топ-80% речи)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "This substance is ninety-nine percent pure. It is an art.",
+        "timestamp": "00:01:42"
+      }
+    },
+    {
+      "id": "bb_s01_w0033",
+      "word": "pure",
+      "lemma": "pure",
+      "transcription": "/pjʊər/",
+      "translation": "чистый (без примесей)",
+      "part_of_speech": "adjective",
+      "tier": 2,
+      "tier_name": "Advanced (Топ-80% речи)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "This substance is ninety-nine percent pure. It is an art.",
+        "timestamp": "00:01:42"
+      }
+    },
+    {
+      "id": "bb_s01_w0034",
+      "word": "art",
+      "lemma": "art",
+      "transcription": "/art/",
+      "translation": "значение слова art",
+      "part_of_speech": "noun / verb",
+      "tier": 2,
+      "tier_name": "Advanced (Топ-80% речи)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "This substance is ninety-nine percent pure. It is an art.",
+        "timestamp": "00:01:42"
+      }
+    },
+    {
+      "id": "bb_s01_w0035",
+      "word": "take",
+      "lemma": "take",
+      "transcription": "/take/",
+      "translation": "значение слова take",
+      "part_of_speech": "noun / verb",
+      "tier": 2,
+      "tier_name": "Advanced (Топ-80% речи)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "We take the RV into the desert where there is no danger.",
+        "timestamp": "00:01:48"
+      }
+    },
+    {
+      "id": "bb_s01_w0036",
+      "word": "rv",
+      "lemma": "rv",
+      "transcription": "/ˌɑːr ˈviː/",
+      "translation": "дом на колёсах (фургон)",
+      "part_of_speech": "noun",
+      "tier": 2,
+      "tier_name": "Advanced (Топ-80% речи)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "We take the RV into the desert where there is no danger.",
+        "timestamp": "00:01:48"
+      }
+    },
+    {
+      "id": "bb_s01_w0037",
+      "word": "desert",
+      "lemma": "desert",
+      "transcription": "/desert/",
+      "translation": "значение слова desert",
+      "part_of_speech": "noun / verb",
+      "tier": 2,
+      "tier_name": "Advanced (Топ-80% речи)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "We take the RV into the desert where there is no danger.",
+        "timestamp": "00:01:48"
+      }
+    },
+    {
+      "id": "bb_s01_w0038",
+      "word": "danger",
+      "lemma": "danger",
+      "transcription": "/ˈdeɪndʒər/",
+      "translation": "опасность",
+      "part_of_speech": "noun",
+      "tier": 2,
+      "tier_name": "Advanced (Топ-80% речи)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "We take the RV into the desert where there is no danger.",
+        "timestamp": "00:01:48"
+      }
+    },
+    {
+      "id": "bb_s01_w0039",
+      "word": "every",
+      "lemma": "every",
+      "transcription": "/every/",
+      "translation": "значение слова every",
+      "part_of_speech": "noun / verb",
+      "tier": 2,
+      "tier_name": "Advanced (Топ-80% речи)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "Every dealer in town will want to buy from our lab.",
+        "timestamp": "00:01:54"
+      }
+    },
+    {
+      "id": "bb_s01_w0040",
+      "word": "dealer",
+      "lemma": "dealer",
+      "transcription": "/ˈdiːlər/",
+      "translation": "дилер, торговец",
+      "part_of_speech": "noun",
+      "tier": 2,
+      "tier_name": "Advanced (Топ-80% речи)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "Every dealer in town will want to buy from our lab.",
+        "timestamp": "00:01:54"
+      }
+    },
+    {
+      "id": "bb_s01_w0041",
+      "word": "town",
+      "lemma": "town",
+      "transcription": "/town/",
+      "translation": "значение слова town",
+      "part_of_speech": "noun / verb",
+      "tier": 2,
+      "tier_name": "Advanced (Топ-80% речи)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "Every dealer in town will want to buy from our lab.",
+        "timestamp": "00:01:54"
+      }
+    },
+    {
+      "id": "bb_s01_w0042",
+      "word": "buy",
+      "lemma": "buy",
+      "transcription": "/buy/",
+      "translation": "значение слова buy",
+      "part_of_speech": "noun / verb",
+      "tier": 3,
+      "tier_name": "Mastery (100% Все слова)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "Every dealer in town will want to buy from our lab.",
+        "timestamp": "00:01:54"
+      }
+    },
+    {
+      "id": "bb_s01_w0043",
+      "word": "lab",
+      "lemma": "lab",
+      "transcription": "/læb/",
+      "translation": "лаборатория",
+      "part_of_speech": "noun",
+      "tier": 3,
+      "tier_name": "Mastery (100% Все слова)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "Every dealer in town will want to buy from our lab.",
+        "timestamp": "00:01:54"
+      }
+    },
+    {
+      "id": "bb_s01_w0044",
+      "word": "cartel",
+      "lemma": "cartel",
+      "transcription": "/kɑːrˈtɛl/",
+      "translation": "картель",
+      "part_of_speech": "noun",
+      "tier": 3,
+      "tier_name": "Mastery (100% Все слова)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "The cartel is a serious threat. They show no mercy.",
+        "timestamp": "00:02:01"
+      }
+    },
+    {
+      "id": "bb_s01_w0045",
+      "word": "seriou",
+      "lemma": "seriou",
+      "transcription": "/seriou/",
+      "translation": "значение слова seriou",
+      "part_of_speech": "noun / verb",
+      "tier": 3,
+      "tier_name": "Mastery (100% Все слова)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "The cartel is a serious threat. They show no mercy.",
+        "timestamp": "00:02:01"
+      }
+    },
+    {
+      "id": "bb_s01_w0046",
+      "word": "threat",
+      "lemma": "threat",
+      "transcription": "/θrɛt/",
+      "translation": "угроза",
+      "part_of_speech": "noun",
+      "tier": 3,
+      "tier_name": "Mastery (100% Все слова)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "The cartel is a serious threat. They show no mercy.",
+        "timestamp": "00:02:01"
+      }
+    },
+    {
+      "id": "bb_s01_w0047",
+      "word": "show",
+      "lemma": "show",
+      "transcription": "/ʃoʊ/",
+      "translation": "проявлять, показывать",
+      "part_of_speech": "verb",
+      "tier": 3,
+      "tier_name": "Mastery (100% Все слова)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "The cartel is a serious threat. They show no mercy.",
+        "timestamp": "00:02:01"
+      }
+    },
+    {
+      "id": "bb_s01_w0048",
+      "word": "mercy",
+      "lemma": "mercy",
+      "transcription": "/ˈmɜːrsi/",
+      "translation": "милосердие, пощада",
+      "part_of_speech": "noun",
+      "tier": 3,
+      "tier_name": "Mastery (100% Все слова)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "The cartel is a serious threat. They show no mercy.",
+        "timestamp": "00:02:01"
+      }
+    },
+    {
+      "id": "bb_s01_w0049",
+      "word": "ask",
+      "lemma": "ask",
+      "transcription": "/ask/",
+      "translation": "значение слова ask",
+      "part_of_speech": "noun / verb",
+      "tier": 3,
+      "tier_name": "Mastery (100% Все слова)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "You asked me if I was in the meth business or the money business.",
+        "timestamp": "00:02:07"
+      }
+    },
+    {
+      "id": "bb_s01_w0050",
+      "word": "neither",
+      "lemma": "neither",
+      "transcription": "/neither/",
+      "translation": "значение слова neither",
+      "part_of_speech": "noun / verb",
+      "tier": 3,
+      "tier_name": "Mastery (100% Все слова)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "Neither. I am in the empire business.",
+        "timestamp": "00:02:12"
+      }
+    },
+    {
+      "id": "bb_s01_w0051",
+      "word": "empire",
+      "lemma": "empire",
+      "transcription": "/ˈɛmpaɪər/",
+      "translation": "империя",
+      "part_of_speech": "noun",
+      "tier": 3,
+      "tier_name": "Mastery (100% Все слова)",
+      "frequency_in_season": 1,
+      "context": {
+        "sentence": "Neither. I am in the empire business.",
+        "timestamp": "00:02:12"
+      }
+    }
+  ]
+}
